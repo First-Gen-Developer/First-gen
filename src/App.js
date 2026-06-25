@@ -9,7 +9,7 @@ export default function App() {
 
   useEffect(() => {
     fetch(window.location.hostname === "localhost"
-      ? "https://work-dev-roan.vercel.app/api/location"
+      ? "https://www.firstgendigital.in//api/location"
       : "/api/location")
       .then(res => res.json())
       .then(data => {
