@@ -11,4 +11,39 @@
     <priority>1.0</priority>
   </url>
 
+  <url>
+    <loc>https://firstgendigital.in/student-protfolio</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://firstgendigital.in/personal-protfolio</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://firstgendigital.in/business-protfolio</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://firstgendigital.in/redesign-protfolio</loc>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://firstgendigital.in/privacy-policy</loc>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://firstgendigital.in/terms-and-conditions</loc>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://firstgendigital.in/refund-policy</loc>
+    <priority>0.4</priority>
+  </url>
+
 </urlset>
