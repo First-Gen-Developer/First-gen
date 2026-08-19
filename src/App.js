@@ -13,6 +13,7 @@ import StudentSampleWebsite from './components/pages/SampleProjects/StudentSampl
 import PersonalSampleWebsite from './components/pages/SampleProjects/PersonalSampleWebsite';
 import BusinessSampleWebsite from './components/pages/SampleProjects/BusinessSampleWebsite';
 import RedesignSampleWebsite from './components/pages/SampleProjects/RedesignSampleWebsite';
+import NotFound from './components/pages/NotFound';
 
 export default function App() {
   const [location, setLocation] = useState({ country: "IN" });
@@ -45,6 +46,7 @@ export default function App() {
         <Route path="/sample-project/personal-website" element={<PersonalSampleWebsite />} />
         <Route path="/sample-project/business-website" element={<BusinessSampleWebsite />} />
         <Route path="/sample-project/redesign-website" element={<RedesignSampleWebsite />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
       <ToastContainer />
     </Router>
