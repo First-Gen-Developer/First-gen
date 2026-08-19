@@ -2,6 +2,13 @@ import React, { useEffect, useState } from 'react'
 import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
 import Home from './components/pages/Home';
 import { ToastContainer } from 'react-toastify';
+import StudentPortfolio from './components/pages/LandingPages/StudentProtfolio';
+import PersonalPortfolio from './components/pages/LandingPages/PersonalProtfolio';
+import BusinessProtfolio from './components/pages/LandingPages/BusinessProtfolio';
+import RedesignProtfolio from './components/pages/LandingPages/RedesignProtfolio';
+import PrivacyPolicy from './components/pages/LeagalPages/PrivacyPolicy';
+import TermsConditions from './components/pages/LeagalPages/TermsConditions';
+import RefundPolicy from './components/pages/LeagalPages/RefundPolicy';
 
 export default function App() {
   const [location, setLocation] = useState({ country: "IN" });
@@ -23,6 +30,13 @@ export default function App() {
     <Router>
       <Routes>
         <Route path='/' element={<Home country={location.country} loading={loading} />} />
+        <Route path='/student-protfolio' element={<StudentPortfolio country={location.country} loading={loading} />} />
+        <Route path='/personal-protfolio' element={<PersonalPortfolio country={location.country} loading={loading} />} />
+        <Route path='/business-protfolio' element={<BusinessProtfolio country={location.country} loading={loading} />} />
+        <Route path='/redesign-protfolio' element={<RedesignProtfolio country={location.country} loading={loading} />} />
+        <Route path="/privacy-policy" element={<PrivacyPolicy country={location.country} />} />
+        <Route path="/terms-and-conditions" element={<TermsConditions country={location.country} />} />
+        <Route path="/refund-policy" element={<RefundPolicy country={location.country} />} />
       </Routes>
       <ToastContainer />
     </Router>

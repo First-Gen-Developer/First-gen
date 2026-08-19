@@ -1,7 +1,7 @@
 import React from 'react'
 import { motion } from 'framer-motion'
 import LoadLottie from '../../loadLottie'
-import Sent from "../../json/MailSent.json"
+import Sent from "../../utils/json/MailSent.json"
 
 export default function BookingFormSuccess() {
   return (
