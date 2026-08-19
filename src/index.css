@@ -83,6 +83,10 @@ body {
   font-weight: 500;
 }
 
+.react-international-phone-country-selector-button__button-content {
+  margin-top: 10px;
+}
+
 @media (max-width : 425px) {
   .react-international-phone-flag-emoji {
     width: 20px !important;
@@ -92,6 +96,10 @@ body {
   .react-international-phone-country-selector-dropdown {
     width: 200px !important;
     max-height: 150px !important;
+  }
+
+  .react-international-phone-country-selector-button__button-content {
+    margin-top: 0px;
   }
 }
 

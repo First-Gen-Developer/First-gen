@@ -105,7 +105,7 @@ export default function Services({ setWebType, setFormOpen }) {
                 glareSize={300}
                 transitionDuration={800}
                 playOnce={false}
-                className="mx-auto mt-3 md:mt-6 mb-[60px] md:mb-0"
+                className="mx-auto mt-3 md:mt-6"
                 style={{
                     boxShadow:
                         "0px 0px 52.81px 0px #0066FF1A, 0px 0px 26.4px 0px #0066FF4D",

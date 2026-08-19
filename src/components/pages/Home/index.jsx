@@ -12,6 +12,8 @@ import BookingFormSuccess from '../SuccessPages/BookingFormSuccess';
 import FAQ from './Faq';
 import SplashCursor from '../../utils/ui/SplashCursor';
 import GlareHover from '../../utils/ui/GlareHover';
+import Projects from './Projects';
+import { motion, useScroll, useSpring } from "framer-motion";
 
 
 export default function Home({ country, loading, }) {
@@ -19,6 +21,16 @@ export default function Home({ country, loading, }) {
   const [websiteType, setWebType] = React.useState("");
   const [success, setSuccess] = React.useState(false);
   const [formOpen, setFormOpen] = React.useState(false);
+  const scrollContainerRef = React.useRef(null);
+  const { scrollYProgress } = useScroll({
+    container: scrollContainerRef,
+  });
+
+  const smoothProgress = useSpring(scrollYProgress, {
+    stiffness: 100,
+    damping: 30,
+    mass: 0.2,
+  });
 
   React.useEffect(() => {
     if (success) {
@@ -31,7 +43,16 @@ export default function Home({ country, loading, }) {
   }, [success]);
 
   return (
-    <div className='relative overflow-y-scroll scroll-smooth bg-gradient-to-br from-[#0A0E27] via-[#000000] to-[#0D1B3A] h-screen [&::-webkit-scrollbar]:w-[3px] [&::-webkit-scrollbar-track]:rounded-full [&::-webkit-scrollbar-track]:bg-[#000000] [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-[#0D1B3A]'>
+    <div ref={scrollContainerRef} className='relative overflow-y-scroll scroll-smooth bg-gradient-to-br from-[#0A0E27] via-[#000000] to-[#0D1B3A] h-screen [&::-webkit-scrollbar]:w-[3px] [&::-webkit-scrollbar-track]:rounded-full [&::-webkit-scrollbar-track]:bg-[#000000] [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-[#0D1B3A]'>
+      <motion.div
+        className="fixed top-0 left-0 right-0 z-[9999] h-[3px] origin-left"
+        style={{
+          scaleX: smoothProgress,
+          background:
+            "linear-gradient(90deg, #0371E4 0%, #05AFFF 50%, #00D98C 100%)",
+          boxShadow: "0 0 10px #05AFFF",
+        }}
+      />
       <SplashCursor
         DENSITY_DISSIPATION={3.5}
         VELOCITY_DISSIPATION={2}
@@ -57,6 +78,9 @@ export default function Home({ country, loading, }) {
       </section>
       <section id='services'>
         <Services setWebType={setWebType} setFormOpen={setFormOpen} />
+      </section>
+      <section id="projects">
+        <Projects />
       </section>
       <section id='process'>
         <OurProcess />

@@ -1,7 +1,7 @@
 import React from "react";
 import LegalPage from "./LegalPage";
 
-export default function RefundPolicy() {
+export default function RefundPolicy({ country }) {
     const sections = [
         {
             heading: "Project Cancellation",
