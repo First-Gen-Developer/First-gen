@@ -1,6 +1,6 @@
 import { createClient } from "@supabase/supabase-js";
 
-const supabaseUrl = process.env.REACT_APP_SUPABASE_URL || "https://sqxjdgipfskkcqycsmcs.supabase.co";
-const supabaseKey = process.env.REACT_APP_SUPABASE_PUBLISHABLE_KEY || "sb_publishable_ezg5g5plmvxNwrn-YtS4JQ_CzDaaJXw";
+const supabaseUrl = process.env.SUPABASE_URL;
+const supabaseKey = process.env.SUPABASE_PUBLISHABLE_KEY;
 
 export const supabase = createClient(supabaseUrl, supabaseKey);
